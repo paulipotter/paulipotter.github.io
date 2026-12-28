@@ -7,8 +7,10 @@ version: 2
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
+    # Every two weeks: the 1st and 15th of each month (UTC).
     schedule:
-      interval: "weekly"
+      interval: "cron"
+      cronjob: "0 9 1,15 * *"
     groups:
       all-actions:
         patterns:
